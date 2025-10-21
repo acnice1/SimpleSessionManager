@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Session Manager",
+  "version": "1.0.0",
+  "description": "Save all open tabs as a session and restore them later.",
+  "action": { "default_title": "Session Manager", "default_popup": "popup.html" },
+  "permissions": ["tabs", "storage", "windows"],
+  "host_permissions": ["<all_urls>"]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Session Manager</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 14px; width: 320px; }
+      h1 { font-size: 16px; margin: 0 0 10px; }
+      .row { display: flex; gap: 8px; margin-bottom: 10px; }
+      input[type="text"] { flex: 1; padding: 6px 8px; }
+      button { padding: 6px 10px; cursor: pointer; }
+      .muted { color: #475569; font-size: 12px; margin: 6px 0 12px; }
+      details { border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px; margin-bottom: 8px; }
+      summary { cursor: pointer; font-weight: 600; }
+      .actions { display: flex; gap: 6px; margin-top: 8px; }
+      .badge { font-size: 11px; padding: 2px 6px; background:#eef2ff; border-radius: 999px; margin-left: 6px;}
+    </style>
+  </head>
+  <body>
+    <h1>Simple Session Manager</h1>
+    <div class="row">
+      <input id="sessionName" type="text" placeholder="Session name (optional)" />
+      <button id="saveBtn">Save</button>
+    </div>
+    <div class="muted">Saves all tabs from all windows. Restores into new windows.</div>
+    <div id="sessions"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
